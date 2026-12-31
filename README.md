@@ -38,7 +38,7 @@ Both examples have planted defects, so both commands report errors. The exit cod
 
 ## Licence
 
-[MIT](LICENSE). Much of the code was written by AI coding agents (Claude Code and Codex) under my direction.
+[MIT](LICENSE).
 
 ## По-русски
 
